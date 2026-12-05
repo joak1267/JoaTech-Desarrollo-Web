@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# JoaTech — Desarrollo Web & Soluciones Digitales
 
-## Getting Started
+Sitio web corporativo y vitrina de proyectos de **JoaTech**, construido con **Next.js (App Router)**, **TypeScript**, **Tailwind CSS v4**, animaciones avanzadas (`Framer Motion`, `Three.js`, `OGL`) y validación de formularios con `React Hook Form` + `Zod`.
 
-First, run the development server:
+🔗 **Sitio en Vivo:** [joa-tech-desarrollo-web.vercel.app](https://joa-tech-desarrollo-web.vercel.app/)
 
+---
+
+## Arquitectura y Stack
+
+* **Framework:** Next.js (App Router) + React + TypeScript
+* **Estilos & UI:** Tailwind CSS v4, `lucide-react`, `framer-motion`, `lottie-react`
+* **Gráficos 3D / WebGL:** `three`, `ogl`, `postprocessing`
+* **Formularios & Validación:** `react-hook-form`, `zod`, `@hookform/resolvers`
+* **Backend / API Routes:** `app/api/contact/route.ts` para recepción y validación de consultas y cotizaciones
+
+---
+
+## Instalación y Uso Local
+
+### 1. Clonar e instalar dependencias
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/joak1267/JoaTech-Desarrollo-Web.git
+cd JoaTech-Desarrollo-Web
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Variables de entorno (opcional para envío real de emails)
+Creá un archivo `.env.local` si configurás envío de correos vía Resend:
+```env
+RESEND_API_KEY=your-resend-api-key
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Levantar en desarrollo
+```bash
+npm run dev
+```
+Abrí [http://localhost:3000](http://localhost:3000) en tu navegador.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. Build de producción y lint
+```bash
+npm run lint
+npm run build
+npm run start
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Estructura del Proyecto
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```text
+JoaTech-Desarrollo-Web/
+├── app/             # Rutas App Router, layouts y API routes (/api/contact)
+├── components/      # Componentes modulares de UI, secciones y efectos WebGL
+├── hooks/           # Custom hooks de React
+├── lib/             # Utilidades, validaciones y helpers
+└── public/          # Assets estáticos y previews de proyectos
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Autor
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Joaquín Gil Apesteguia** · [GitHub](https://github.com/joak1267) · [Portafolio](https://portafolio-joa-tech.vercel.app/)
